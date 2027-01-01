@@ -10,7 +10,7 @@ FinSight Pro is a portfolio analytics and risk-measurement application built wit
 
 Users can explore a synthetic demonstration portfolio or upload a time series of portfolio and benchmark values. The application calculates metrics and visualises portfolio growth, drawdowns and rolling volatility.
 
-**Current milestone: V3 — Portfolio Risk Intelligence.**
+**Current milestone: V3 — Portfolio Risk Intelligence.** The V4 multi-asset extension is available in [v4-allocation-risk-lab](v4-allocation-risk-lab/README.md).
 
 ## Features
 
@@ -101,6 +101,14 @@ finsight-pro-portfolio-intelligence/
 ├── risk_engine.py
 ├── requirements.txt
 ├── sample_portfolio_history.csv
+├── v4-allocation-risk-lab/
+│   ├── app.py
+│   ├── risk_engine.py
+│   ├── requirements.txt
+│   ├── sample_prices.csv
+│   ├── README.md
+│   ├── assets/dashboard-preview.svg
+│   └── tests/test_risk_engine.py
 ├── tests/
 │   └── test_risk_engine.py
 ├── assets/
@@ -111,18 +119,18 @@ finsight-pro-portfolio-intelligence/
 
 ## Roadmap
 
-| Version | Planned capability | Status |
+| Version | Capability | Status |
 |---|---|---|
 | V1 | Holdings, valuation and allocation | Foundation in companion FinSight project |
 | V2 | Transaction ledger and realised P/L | Foundation in companion FinSight project |
-| V3 | Sharpe, Sortino, VaR, CVaR, beta and drawdown | Current |
-| V4 | Multi-asset allocation and rolling factor analysis | Planned |
-| V5 | Stress testing, scenario analysis and risk-report export | Planned |
+| V3 | Sharpe, Sortino, VaR, CVaR, beta and drawdown | Implemented |
+| V4 | Multi-asset allocation, correlation and risk attribution | Implemented in subfolder |
+| V5 | Stress testing, scenario analysis and risk-report export | Next |
 | V6 | Optional market-data integration and scheduled refresh | Planned |
 
 ## Limitations
 
-The included demo series is synthetic. The current engine expects a portfolio value time series, not individual transaction cash flows. It does not model deposits, withdrawals, fees, taxes, dividends, currency conversion or corporate actions. Risk estimates are not forecasts.
+The included demo series is synthetic. The V3 engine expects a portfolio value time series, not individual transaction cash flows. It does not model deposits, withdrawals, fees, taxes, dividends, currency conversion or corporate actions. Risk estimates are not forecasts.
 
 ## Disclaimer
 
